@@ -1,28 +1,28 @@
 {
-  "version": "0.6",
-  "windows_url": "https://drive.google.com/file/d/19uKRiy36er9BlRBlo_WI1lL3wJOzZ9pa/view?usp=drivesdk",
-  "mac_url": "https://drive.google.com/file/d/1oGGzf2NCUbl_18AfPZ9J5yBfrSHnBzEG/view?usp=drivesdk",
-  "mac_intel_url": "https://drive.google.com/file/d/1zpWdF2gp6ljXBVgKkY4HN1rE5M3EI1zN/view?usp=drivesdk",
-  "notes_en": "More reliable saving when a clip is damaged, cleaner upgrades, and fixed pause/resume edge cases.",
-  "notes_zh_TW": "片段受損時存檔更穩定、更新流程更乾淨，並修正暫停與繼續錄製的邊界問題。",
+  "version": "0.7",
+  "windows_url": "https://drive.google.com/file/d/1zBGT_oTIypY-1NkjY1dYN7caZosbOMp3/view?usp=drivesdk",
+  "mac_url": "https://drive.google.com/file/d/1pnL2xYhHmZMXWjnqj5LhTKRpMRZMIBC0/view?usp=drivesdk",
+  "mac_intel_url": "https://drive.google.com/file/d/1ELCK3Sr2eBNUo5VUuii8GDgy2ZU49SLx/view?usp=drivesdk",
+  "notes_en": "Keeps slow clips on heavy setups, fixes red border alignment and settings races, and makes upgrades and monitor changes smoother.",
+  "notes_zh_TW": "高負載時不再漏掉較慢的片段、修正紅框位置與設定覆蓋問題，並讓更新與外接螢幕切換更順暢。",
   "features_en": [
-    "Saved videos no longer trigger repeated 'Could not save' warnings on later launches.",
-    "One damaged clip no longer blocks the rest of a recording from saving.",
-    "Freeing disk space while the screen is locked no longer starts recording on the lock screen.",
-    "Pressing Resume clears a stuck lock or sleep pause when the computer is actually unlocked.",
-    "Pressing Quit a second time during a long save finishes the current clip and exits promptly.",
-    "The Windows installer asks the app to quit cleanly before upgrading instead of force-closing it.",
-    "Interrupted clips that stop cleanly on a boundary are now caught as unfinished during recovery.",
-    "File-name errors now show in Traditional Chinese on Chinese systems."
+    "Slow 12-minute clips on multi-monitor setups are kept instead of silently dropped.",
+    "The red recording border aligns properly on Retina Macs and scaled Windows screens, and toggles live.",
+    "Changing one setting no longer undoes another, such as unchecked monitors or your save folder.",
+    "Unfinished recordings stay visible with a retry option on later launches until resolved.",
+    "Unplugging or docking a monitor keeps exclusions intact and avoids slow full-day re-encodes.",
+    "The Windows installer asks the app to save and quit cleanly before upgrading, and uninstall cleans up login launch.",
+    "Google Drive Desktop is now flagged like OneDrive and iCloud, and Resume respects live screen locks.",
+    "Tray and window status stay in sync when paused, locked, or starting a new recording."
   ],
   "features_zh_TW": [
-    "已成功存檔的影片，之後開啟時不會再重複跳出儲存失敗的提示。",
-    "單一受損片段不會再卡住整段錄製，其他正常片段仍會順利存檔。",
-    "螢幕鎖定時清出磁碟空間，不會再誤錄到鎖定畫面。",
-    "電腦已解鎖卻卡在暫停時，按「繼續」就能正常恢復錄製。",
-    "存檔時間較長時，再按一次結束會先收好目前片段並快速離開。",
-    "Windows 安裝程式在更新前會先請應用程式正常結束，不再直接強制關閉。",
-    "在段落邊界中斷的片段，啟動恢復時也能正確辨識為未完成。",
-    "在中文系統上，檔名錯誤的提示已完整顯示繁體中文。"
+    "多螢幕高負載時，錄製較慢的 12 分鐘片段會完整保留，不再悄悄被略過。",
+    "錄製紅框在 Retina Mac 與縮放 Windows 螢幕上位置正確，且錄製中可即時開關。",
+    "修改單一設定時，不會再覆蓋已取消勾選的螢幕或儲存資料夾。",
+    "未完成儲存的錄製會在下次開啟時持續顯示重試選項，不會悄悄消失。",
+    "拔插或切換外接螢幕時，會保留排除的螢幕，也不必整天重轉檔。",
+    "Windows 安裝程式更新前會先讓應用程式存檔並正常結束，解除安裝也會清除開機啟動項。",
+    "Google 雲端硬碟桌面資料夾現已納入雲端同步提醒，按繼續時也會確實檢查螢幕鎖定狀態。",
+    "暫停、鎖定或重新開始錄製時，系統匣與視窗狀態會保持同步。"
   ]
 }
