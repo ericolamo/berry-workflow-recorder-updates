@@ -1,26 +1,28 @@
 {
-  "version": "0.4",
-  "windows_url": "https://drive.google.com/file/d/1BHlv6jB60JuyGKyLPjQyDbrhwD0c7pdC/view?usp=drivesdk",
-  "mac_url": "https://drive.google.com/file/d/1nE0VKrJN5MT9saMfd13FqKiLRoHi2lmp/view?usp=drivesdk",
-  "mac_intel_url": "https://drive.google.com/file/d/10JdcnDhhISRhWyIpZBE0KXJW6lYnpVcW/view?usp=drivesdk",
-  "notes_en": "Mixed monitor sizes save reliably, pause on lock or sleep, and a clearer tray icon.",
-  "notes_zh_TW": "螢幕大小不同也能可靠存檔，鎖定或睡眠時會暫停，系統匣圖示更清楚。",
+  "version": "0.5",
+  "windows_url": "https://drive.google.com/file/d/1mpChEI6W1wVxC5MU0-vjGA3YR9qDA17I/view?usp=drivesdk",
+  "mac_url": "https://drive.google.com/file/d/1YkVMEgL2cz9KT8ox0_PP_OQEl4-1TJs8/view?usp=drivesdk",
+  "mac_intel_url": "https://drive.google.com/file/d/1r1ij-6WEBZBKbWKcKQlPCp6ZE3DHkSDk/view?usp=drivesdk",
+  "notes_en": "No more flashing windows on open, safer saving, and pause when you lock or close the lid.",
+  "notes_zh_TW": "開啟時不再閃黑色視窗，存檔更安全，鎖定或蓋上筆電會暫停錄製。",
   "features_en": [
-    "Mixed monitor sizes save on the first launch.",
-    "Locking or sleeping the screen pauses recording.",
-    "Quit waits for the open piece to finish instead of cutting it off.",
-    "The tray icon turns red while recording and yellow while paused.",
-    "A cloud Desktop is not used for new recordings unless you choose it.",
-    "Opening the app again shows the window that is already running.",
-    "The file name uses the clock from when you pressed Start."
+    "No more flashing black windows when the app opens.",
+    "A failed save keeps every piece that did not make it into the file.",
+    "Locking the screen or closing the lid pauses recording.",
+    "Unchecking a monitor takes it out of the recording right away.",
+    "An iCloud Desktop is not used for new recordings.",
+    "Quitting or signing out finishes the video instead of leaving it half written.",
+    "The picture stays sharper when you are not recording at full size.",
+    "Save errors are shown in Traditional Chinese on Chinese systems."
   ],
   "features_zh_TW": [
-    "螢幕大小不一樣時，第一次開啟就會存檔。",
-    "鎖定或睡眠時會暫停錄製。",
-    "結束會等正在寫的片段完成，不會直接砍掉。",
-    "錄製時系統匣圖示會變紅，暫停時會變黃。",
-    "除非你自己選擇，新的錄製不會存到雲端桌面。",
-    "再次開啟時會顯示已在執行的視窗。",
-    "檔名用的是按下開始時的時間。"
+    "開啟應用程式時，不會再閃過一排黑色視窗。",
+    "儲存失敗時，沒有放進檔案裡的片段都會留下來。",
+    "鎖定螢幕或蓋上筆電，錄製會暫停。",
+    "錄製中取消勾選螢幕，下一段就不會再錄到它。",
+    "桌面如果在 iCloud，新的錄製不會存到那裡。",
+    "結束或登出時會把影片存完，不會只留下一半。",
+    "不是用原始大小錄製時，畫面會比較清楚。",
+    "在中文系統上，儲存失敗的說明會顯示繁體中文。"
   ]
 }
