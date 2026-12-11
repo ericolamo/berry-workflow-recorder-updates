@@ -1,22 +1,26 @@
 {
-  "version": "0.3",
-  "windows_url": "https://drive.google.com/file/d/1WGIEB_3el2ibqCzN188RKqUDGLrajuVN/view?usp=drivesdk",
-  "mac_url": "https://drive.google.com/file/d/1OxcNvVjR3885VjzInuE7cL_5PvTHnYIm/view?usp=drivesdk",
-  "mac_intel_url": "https://drive.google.com/file/d/1vMz0JoDAxY9OOv4K9enTzXQBWOa3ofZK/view?usp=drivesdk",
-  "notes_en": "See what's new before you download, a shorter version number, and steadier recording across monitor changes.",
-  "notes_zh_TW": "下載前可先看新功能，版本號更簡短，螢幕變動時錄製更穩定。",
+  "version": "0.4",
+  "windows_url": "https://drive.google.com/file/d/1BHlv6jB60JuyGKyLPjQyDbrhwD0c7pdC/view?usp=drivesdk",
+  "mac_url": "https://drive.google.com/file/d/1nE0VKrJN5MT9saMfd13FqKiLRoHi2lmp/view?usp=drivesdk",
+  "mac_intel_url": "https://drive.google.com/file/d/10JdcnDhhISRhWyIpZBE0KXJW6lYnpVcW/view?usp=drivesdk",
+  "notes_en": "Mixed monitor sizes save reliably, pause on lock or sleep, and a clearer tray icon.",
+  "notes_zh_TW": "螢幕大小不同也能可靠存檔，鎖定或睡眠時會暫停，系統匣圖示更清楚。",
   "features_en": [
-    "Click the update notice to see what's new before you download.",
-    "The version number is now short and easy to spot (v0.3).",
-    "Keeps recording when you unplug or replug your monitors.",
-    "Works with any monitor setup: laptop only, dual screens, portrait or landscape.",
-    "Switch between English and Chinese anytime."
+    "Mixed monitor sizes save on the first launch.",
+    "Locking or sleeping the screen pauses recording.",
+    "Quit waits for the open piece to finish instead of cutting it off.",
+    "The tray icon turns red while recording and yellow while paused.",
+    "A cloud Desktop is not used for new recordings unless you choose it.",
+    "Opening the app again shows the window that is already running.",
+    "The file name uses the clock from when you pressed Start."
   ],
   "features_zh_TW": [
-    "點一下更新通知，下載前就能先看新功能。",
-    "版本號更簡短好認（v0.3）。",
-    "拔除或重新接上螢幕時會持續錄製。",
-    "支援各種螢幕配置：只用筆電、雙螢幕、直式或橫式。",
-    "隨時切換中文或英文。"
+    "螢幕大小不一樣時，第一次開啟就會存檔。",
+    "鎖定或睡眠時會暫停錄製。",
+    "結束會等正在寫的片段完成，不會直接砍掉。",
+    "錄製時系統匣圖示會變紅，暫停時會變黃。",
+    "除非你自己選擇，新的錄製不會存到雲端桌面。",
+    "再次開啟時會顯示已在執行的視窗。",
+    "檔名用的是按下開始時的時間。"
   ]
 }
