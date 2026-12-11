@@ -1,28 +1,28 @@
 {
-  "version": "0.5",
-  "windows_url": "https://drive.google.com/file/d/1mpChEI6W1wVxC5MU0-vjGA3YR9qDA17I/view?usp=drivesdk",
-  "mac_url": "https://drive.google.com/file/d/1YkVMEgL2cz9KT8ox0_PP_OQEl4-1TJs8/view?usp=drivesdk",
-  "mac_intel_url": "https://drive.google.com/file/d/1r1ij-6WEBZBKbWKcKQlPCp6ZE3DHkSDk/view?usp=drivesdk",
-  "notes_en": "No more flashing windows on open, safer saving, and pause when you lock or close the lid.",
-  "notes_zh_TW": "開啟時不再閃黑色視窗，存檔更安全，鎖定或蓋上筆電會暫停錄製。",
+  "version": "0.6",
+  "windows_url": "https://drive.google.com/file/d/19uKRiy36er9BlRBlo_WI1lL3wJOzZ9pa/view?usp=drivesdk",
+  "mac_url": "https://drive.google.com/file/d/1oGGzf2NCUbl_18AfPZ9J5yBfrSHnBzEG/view?usp=drivesdk",
+  "mac_intel_url": "https://drive.google.com/file/d/1zpWdF2gp6ljXBVgKkY4HN1rE5M3EI1zN/view?usp=drivesdk",
+  "notes_en": "More reliable saving when a clip is damaged, cleaner upgrades, and fixed pause/resume edge cases.",
+  "notes_zh_TW": "片段受損時存檔更穩定、更新流程更乾淨，並修正暫停與繼續錄製的邊界問題。",
   "features_en": [
-    "No more flashing black windows when the app opens.",
-    "A failed save keeps every piece that did not make it into the file.",
-    "Locking the screen or closing the lid pauses recording.",
-    "Unchecking a monitor takes it out of the recording right away.",
-    "An iCloud Desktop is not used for new recordings.",
-    "Quitting or signing out finishes the video instead of leaving it half written.",
-    "The picture stays sharper when you are not recording at full size.",
-    "Save errors are shown in Traditional Chinese on Chinese systems."
+    "Saved videos no longer trigger repeated 'Could not save' warnings on later launches.",
+    "One damaged clip no longer blocks the rest of a recording from saving.",
+    "Freeing disk space while the screen is locked no longer starts recording on the lock screen.",
+    "Pressing Resume clears a stuck lock or sleep pause when the computer is actually unlocked.",
+    "Pressing Quit a second time during a long save finishes the current clip and exits promptly.",
+    "The Windows installer asks the app to quit cleanly before upgrading instead of force-closing it.",
+    "Interrupted clips that stop cleanly on a boundary are now caught as unfinished during recovery.",
+    "File-name errors now show in Traditional Chinese on Chinese systems."
   ],
   "features_zh_TW": [
-    "開啟應用程式時，不會再閃過一排黑色視窗。",
-    "儲存失敗時，沒有放進檔案裡的片段都會留下來。",
-    "鎖定螢幕或蓋上筆電，錄製會暫停。",
-    "錄製中取消勾選螢幕，下一段就不會再錄到它。",
-    "桌面如果在 iCloud，新的錄製不會存到那裡。",
-    "結束或登出時會把影片存完，不會只留下一半。",
-    "不是用原始大小錄製時，畫面會比較清楚。",
-    "在中文系統上，儲存失敗的說明會顯示繁體中文。"
+    "已成功存檔的影片，之後開啟時不會再重複跳出儲存失敗的提示。",
+    "單一受損片段不會再卡住整段錄製，其他正常片段仍會順利存檔。",
+    "螢幕鎖定時清出磁碟空間，不會再誤錄到鎖定畫面。",
+    "電腦已解鎖卻卡在暫停時，按「繼續」就能正常恢復錄製。",
+    "存檔時間較長時，再按一次結束會先收好目前片段並快速離開。",
+    "Windows 安裝程式在更新前會先請應用程式正常結束，不再直接強制關閉。",
+    "在段落邊界中斷的片段，啟動恢復時也能正確辨識為未完成。",
+    "在中文系統上，檔名錯誤的提示已完整顯示繁體中文。"
   ]
 }
