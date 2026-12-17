@@ -1,28 +1,22 @@
 {
-  "version": "0.7",
-  "windows_url": "https://drive.google.com/file/d/1zBGT_oTIypY-1NkjY1dYN7caZosbOMp3/view?usp=drivesdk",
-  "mac_url": "https://drive.google.com/file/d/1pnL2xYhHmZMXWjnqj5LhTKRpMRZMIBC0/view?usp=drivesdk",
-  "mac_intel_url": "https://drive.google.com/file/d/1ELCK3Sr2eBNUo5VUuii8GDgy2ZU49SLx/view?usp=drivesdk",
-  "notes_en": "Keeps slow clips on heavy setups, fixes red border alignment and settings races, and makes upgrades and monitor changes smoother.",
-  "notes_zh_TW": "高負載時不再漏掉較慢的片段、修正紅框位置與設定覆蓋問題，並讓更新與外接螢幕切換更順暢。",
+  "version": "0.8",
+  "windows_url": "https://drive.google.com/file/d/1WkNNqgxZjdWs_CyAOPNhb35UqokjpHzb/view?usp=drivesdk",
+  "mac_url": "https://drive.google.com/file/d/1RkhK2347BLDLaySdbGaH_5zPhujXug9H/view?usp=drivesdk",
+  "mac_intel_url": "https://drive.google.com/file/d/1QH-TLcBpWGWts9PpJSii2cPg4WHeSrYl/view?usp=drivesdk",
+  "notes_en": "Recording now pauses during sleep and continues the same recording on wake, and the timer no longer resets.",
+  "notes_zh_TW": "電腦睡眠時錄影會暫停，喚醒後自動接續同一段錄影，計時器也不會再歸零。",
   "features_en": [
-    "Slow 12-minute clips on multi-monitor setups are kept instead of silently dropped.",
-    "The red recording border aligns properly on Retina Macs and scaled Windows screens, and toggles live.",
-    "Changing one setting no longer undoes another, such as unchecked monitors or your save folder.",
-    "Unfinished recordings stay visible with a retry option on later launches until resolved.",
-    "Unplugging or docking a monitor keeps exclusions intact and avoids slow full-day re-encodes.",
-    "The Windows installer asks the app to save and quit cleanly before upgrading, and uninstall cleans up login launch.",
-    "Google Drive Desktop is now flagged like OneDrive and iCloud, and Resume respects live screen locks.",
-    "Tray and window status stay in sync when paused, locked, or starting a new recording."
+    "Closing the laptop or letting it sleep pauses the recording instead of ending it.",
+    "When you wake the computer, the same recording continues on its own.",
+    "The timer shows the full time you have recorded, and it stays still while paused.",
+    "The timer no longer jumps back to zero after sleep.",
+    "The time on the tray icon matches the time in the window."
   ],
   "features_zh_TW": [
-    "多螢幕高負載時，錄製較慢的 12 分鐘片段會完整保留，不再悄悄被略過。",
-    "錄製紅框在 Retina Mac 與縮放 Windows 螢幕上位置正確，且錄製中可即時開關。",
-    "修改單一設定時，不會再覆蓋已取消勾選的螢幕或儲存資料夾。",
-    "未完成儲存的錄製會在下次開啟時持續顯示重試選項，不會悄悄消失。",
-    "拔插或切換外接螢幕時，會保留排除的螢幕，也不必整天重轉檔。",
-    "Windows 安裝程式更新前會先讓應用程式存檔並正常結束，解除安裝也會清除開機啟動項。",
-    "Google 雲端硬碟桌面資料夾現已納入雲端同步提醒，按繼續時也會確實檢查螢幕鎖定狀態。",
-    "暫停、鎖定或重新開始錄製時，系統匣與視窗狀態會保持同步。"
+    "蓋上筆電或讓電腦進入睡眠時，錄影會暫停，不會自己結束。",
+    "喚醒電腦後，同一段錄影會自動繼續。",
+    "計時器顯示整段已錄的時間，暫停時數字會停住。",
+    "睡眠之後，計時器不會再跳回零。",
+    "系統匣圖示上的時間和視窗裡的時間相同。"
   ]
 }
